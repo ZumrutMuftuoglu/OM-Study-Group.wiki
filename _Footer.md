@@ -1,3 +1,3 @@
 ## Join OpenMined
-* [Website](https://www.openmined.org/)
-* [Slack](http://slack.openmined.org/) and channel #sg_om_explorers 
+* [OpenMined Website](https://www.openmined.org/)
+* [Join OpenMined Slack](http://slack.openmined.org/) and channel #sg_om_explorers 
